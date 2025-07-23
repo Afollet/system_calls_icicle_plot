@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Unix System Calls Icicle Plot</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <div>                        <script type="text/javascript">window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-2.24.1.min.js"></script>                <div id="10269411-ae64-4ce7-b2e4-e3d31f717f0e" class="plotly-graph-div" style="height:1090px; width:100%;"></div>            <script type="text/javascript">                                    window.PLOTLYENV=window.PLOTLYENV || {};                                    if (document.getElementById("10269411-ae64-4ce7-b2e4-e3d31f717f0e")) {                    Plotly.newPlot(                        "10269411-ae64-4ce7-b2e4-e3d31f717f0e",                        [{"branchvalues":"total","ids":["root","unix_syscall","unix_kernel","genunix_syscall_layer","unix_trap_layer","unix_vm_layer","unix_io_layer","genunix_file_ops","genunix_memory_ops","unix_page_management","unix_memory_allocation","genunix_open_subsystem","genunix_rw_subsystem","genunix_mmap_subsystem","genunix_brk_subsystem","unix_page_fault_handler","unix_tlb_management","genunix_vnode_operations","genunix_file_descriptor_mgmt","genunix_read_operations","genunix_write_operations","genunix_address_space_mgmt","genunix_segment_operations","unix_vm_fault_core","unix_anon_page_handler","genunix_vn_openat","genunix_vop_lookup","genunix_vn_rele","genunix_falloc","genunix_unfalloc","genunix_vn_read","genunix_uio_read","genunix_vn_write","genunix_uio_write","genunix_as_map","genunix_as_unmap","genunix_segvn_create","genunix_seg_attach","unix_vm_anon_alloc","unix_vm_page_alloc","unix_anon_getpage","unix_anon_map","genunix_lookuppn","genunix_vop_open","genunix_audit_openat","genunix_pn_getcomponent","genunix_dnlc_lookup","ufs_open","tmpfs_open","genunix_getf","genunix_setf","genunix_vop_read","genunix_rwlock_enter","genunix_vop_write","genunix_rwlock_exit","genunix_hat_memload","genunix_seg_create","unix_anon_alloc","unix_swap_alloc","unix_page_create","unix_page_get","genunix_strcmp","genunix_pn_skipslash","genunix_hash_lookup","genunix_dnlc_enter","ufs_iget","ufs_access","tmpfs_lookup","tmpfs_create","genunix_fd_find","genunix_fd_reserve","ufs_read","tmpfs_read","ufs_write","tmpfs_write","genunix_hat_devload","genunix_hat_load","unix_kmem_alloc","unix_anon_init","unix_page_add","unix_page_sub","genunix_bcmp","genunix_strlen","genunix_mod_hash_find","genunix_hash_destroy","ufs_iread","ufs_ihash","ufs_getpage","ufs_ioctl","tmpfs_getpage","tmpfs_map","ufs_putpage","ufs_sync","genunix_mmu_probe","genunix_hat_update","unix_vmem_alloc","unix_vmem_free","unix_page_hashin","unix_page_hashout","genunix_bcopy","genunix_bzero","genunix_copyin","genunix_copyout","genunix_hash_search","genunix_hash_insert","ufs_bread","ufs_bmap","tmpfs_bread","tmpfs_bmap","ufs_bwrite","ufs_bdwrite","genunix_btop","genunix_ptob","unix_vmem_create","unix_vmem_destroy","unix_page_pp_lock","unix_page_pp_unlock","unix_vmem_seg_alloc","unix_vmem_seg_free","genunix_pfn_to_page","genunix_page_to_pfn","ufs_getblk","ufs_bio_read","ufs_balloc","ufs_bio_write"],"labels":["root","unix_sys_syscall","unix_kernel","genunix_syscall_layer","unix_trap_layer","unix_vm_layer","unix_io_layer","genunix_file_ops","genunix_memory_ops","unix_page_management","unix_memory_allocation","genunix_open_subsystem","genunix_rw_subsystem","genunix_mmap_subsystem","genunix_brk_subsystem","unix_page_fault_handler","unix_tlb_management","genunix_vnode_operations","genunix_file_descriptor_mgmt","genunix_read_operations","genunix_write_operations","genunix_address_space_mgmt","genunix_segment_operations","unix_vm_fault_core","unix_anon_page_handler","genunix_vn_openat","genunix_vop_lookup","genunix_vn_rele","genunix_falloc","genunix_unfalloc","genunix_vn_read","genunix_uio_read","genunix_vn_write","genunix_uio_write","genunix_as_map","genunix_as_unmap","genunix_segvn_create","genunix_seg_attach","unix_vm_anon_alloc","unix_vm_page_alloc","unix_anon_getpage","unix_anon_map","genunix_lookuppn","genunix_vop_open","genunix_audit_openat","genunix_pn_getcomponent","genunix_dnlc_lookup","ufs_open","tmpfs_open","genunix_getf","genunix_setf","genunix_vop_read","genunix_rwlock_enter","genunix_vop_write","genunix_rwlock_exit","genunix_hat_memload","genunix_seg_create","unix_anon_alloc","unix_swap_alloc","unix_page_create","unix_page_get","genunix_strcmp","genunix_pn_skipslash","genunix_hash_lookup","genunix_dnlc_enter","ufs_iget","ufs_access","tmpfs_lookup","tmpfs_create","genunix_fd_find","genunix_fd_reserve","ufs_read","tmpfs_read","ufs_write","tmpfs_write","genunix_hat_devload","genunix_hat_load","unix_kmem_alloc","unix_anon_init","unix_page_add","unix_page_sub","genunix_bcmp","genunix_strlen","genunix_mod_hash_find","genunix_hash_destroy","ufs_iread","ufs_ihash","ufs_getpage","ufs_ioctl","tmpfs_getpage","tmpfs_map","ufs_putpage","ufs_sync","genunix_mmu_probe","genunix_hat_update","unix_vmem_alloc","unix_vmem_free","unix_page_hashin","unix_page_hashout","genunix_bcopy","genunix_bzero","genunix_copyin","genunix_copyout","genunix_hash_search","genunix_hash_insert","ufs_bread","ufs_bmap","tmpfs_bread","tmpfs_bmap","ufs_bwrite","ufs_bdwrite","genunix_btop","genunix_ptob","unix_vmem_create","unix_vmem_destroy","unix_page_pp_lock","unix_page_pp_unlock","unix_vmem_seg_alloc","unix_vmem_seg_free","genunix_pfn_to_page","genunix_page_to_pfn","ufs_getblk","ufs_bio_read","ufs_balloc","ufs_bio_write"],"marker":{"colors":["#FCED60","#FCED60","#FCED60","#FCED60","#FCED60","#FCED60","#FCED60","#FCED60","#FCED60","#FCED60","#FCED60","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#59A2A4","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#6F4688","#6F4688","#6F4688","#6F4688","#6F4688","#6F4688","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#72CD8C","#6F4688","#6F4688","#6F4688","#6F4688","#6F4688","#6F4688","#6F4688","#6F4688"],"line":{"color":"white","width":1}},"parents":[null,"root","root","unix_syscall","unix_syscall","unix_kernel","unix_kernel","genunix_syscall_layer","genunix_syscall_layer","unix_vm_layer","unix_vm_layer","genunix_file_ops","genunix_file_ops","genunix_memory_ops","genunix_memory_ops","unix_page_management","unix_page_management","genunix_open_subsystem","genunix_open_subsystem","genunix_rw_subsystem","genunix_rw_subsystem","genunix_mmap_subsystem","genunix_mmap_subsystem","unix_page_fault_handler","unix_page_fault_handler","genunix_vnode_operations","genunix_vnode_operations","genunix_vnode_operations","genunix_file_descriptor_mgmt","genunix_file_descriptor_mgmt","genunix_read_operations","genunix_read_operations","genunix_write_operations","genunix_write_operations","genunix_address_space_mgmt","genunix_address_space_mgmt","genunix_segment_operations","genunix_segment_operations","unix_vm_fault_core","unix_vm_fault_core","unix_anon_page_handler","unix_anon_page_handler","genunix_vn_openat","genunix_vn_openat","genunix_vn_openat","genunix_lookuppn","genunix_lookuppn","genunix_vop_open","genunix_vop_open","genunix_falloc","genunix_falloc","genunix_vn_read","genunix_vn_read","genunix_vn_write","genunix_vn_write","genunix_as_map","genunix_as_map","unix_vm_anon_alloc","unix_vm_anon_alloc","unix_vm_page_alloc","unix_vm_page_alloc","genunix_pn_getcomponent","genunix_pn_getcomponent","genunix_dnlc_lookup","genunix_dnlc_lookup","ufs_open","ufs_open","tmpfs_open","tmpfs_open","genunix_getf","genunix_getf","genunix_vop_read","genunix_vop_read","genunix_vop_write","genunix_vop_write","genunix_hat_memload","genunix_hat_memload","unix_anon_alloc","unix_anon_alloc","unix_page_create","unix_page_create","genunix_strcmp","genunix_strcmp","genunix_hash_lookup","genunix_hash_lookup","ufs_iget","ufs_iget","ufs_read","ufs_read","tmpfs_read","tmpfs_read","ufs_write","ufs_write","genunix_hat_devload","genunix_hat_devload","unix_kmem_alloc","unix_kmem_alloc","unix_page_add","unix_page_add","genunix_bcmp","genunix_bcmp","genunix_strlen","genunix_strlen","genunix_mod_hash_find","genunix_mod_hash_find","ufs_getpage","ufs_getpage","tmpfs_getpage","tmpfs_getpage","ufs_putpage","ufs_putpage","genunix_mmu_probe","genunix_mmu_probe","unix_vmem_alloc","unix_vmem_alloc","unix_page_hashin","unix_page_hashin","unix_vmem_create","unix_vmem_create","genunix_btop","genunix_btop","ufs_bread","ufs_bread","ufs_bwrite","ufs_bwrite"],"pathbar":{"textfont":{"color":"white","size":12}},"tiling":{"orientation":"v"},"values":[50000,30000,18000,20000,8000,12000,5000,12000,6500,8000,3500,7000,4500,4000,2000,5000,2500,4500,2000,2500,1800,2500,1200,3000,1800,1800,1500,1000,1200,600,1500,800,1100,600,1500,800,700,400,1800,1000,1100,600,900,700,150,500,350,400,250,700,400,900,500,650,380,900,500,1100,600,600,350,300,150,200,120,250,120,150,80,400,250,500,350,400,200,550,300,650,400,350,200,180,100,120,70,150,80,300,150,200,120,250,120,350,180,400,200,200,120,100,60,60,30,80,30,180,100,120,60,150,80,200,120,250,120,120,60,150,80,120,60,120,50,100,40],"type":"icicle"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmapgl":[{"type":"heatmapgl","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"margin":{"l":10,"r":300,"t":70,"b":10},"title":{"font":{"size":30},"text":"Unix System Call Hierarchy","x":0.4,"xanchor":"center"},"font":{"family":"Arial Black","size":14,"color":"black"},"height":1090},                        {"responsive": true}                    )                };                            </script>        </div>
+  
+    <div style="position: absolute; top: 70px; right: 20px; background: white; padding: 15px; width: 250px;">
+        
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #FCED60; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_sys_syscall (30000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #FCED60; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_syscall_layer (20000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #FCED60; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_kernel (18000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #FCED60; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_vm_layer (12000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #FCED60; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_file_ops (12000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #FCED60; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_trap_layer (8000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #FCED60; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_page_management (8000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_open_subsystem (7000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #FCED60; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_memory_ops (6500)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #FCED60; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_io_layer (5000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_page_fault_handler (5000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_rw_subsystem (4500)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_vnode_operations (4500)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_mmap_subsystem (4000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #FCED60; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_memory_allocation (3500)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_vm_fault_core (3000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_tlb_management (2500)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_read_operations (2500)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_address_space_mgmt (2500)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_brk_subsystem (2000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_file_descriptor_mgmt (2000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_write_operations (1800)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_anon_page_handler (1800)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_vn_openat (1800)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_vm_anon_alloc (1800)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_vop_lookup (1500)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_vn_read (1500)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_as_map (1500)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_segment_operations (1200)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_falloc (1200)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_vn_write (1100)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_anon_getpage (1100)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_anon_alloc (1100)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_vn_rele (1000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_vm_page_alloc (1000)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_lookuppn (900)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_vop_read (900)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_hat_memload (900)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_uio_read (800)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_as_unmap (800)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_segvn_create (700)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_vop_open (700)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_getf (700)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_vop_write (650)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #72CD8C; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_kmem_alloc (650)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_unfalloc (600)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">genunix_uio_write (600)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_anon_map (600)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_swap_alloc (600)</span>
+        </div>
+    
+        <div style="display: flex; align-items: center; margin-bottom: 8px;">
+            <div style="width: 12px; height: 12px; background-color: #59A2A4; border-radius: 50%; margin-right: 8px; border: 1px solid #ccc;"></div>
+            <span style="font-size: 12px; font-weight: bold;">unix_page_create (600)</span>
+        </div>
+    
+    </div>
+
+</body>
+</html>
